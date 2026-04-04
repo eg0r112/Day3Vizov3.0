@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FastFood.Core/FastFood.Core.csproj" />
+  <Project Path="FastFood.Tests/FastFood.Tests.csproj" />
+</Solution>
